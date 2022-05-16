@@ -1,7 +1,7 @@
 # introduction of team 13
-|s.no|name|hobbies|photo|
-|----|----|-------|-----|
-|1|shama|dancing|<img src="https://user-images.githubusercontent.com/105427676/168063266-6c6ae132-d285-4264-a032-afbc8f1ff8e1.png" width="30">||
-|2|sanika|singing|
-|3|kushal|cricket|
-|4|aryan|gaming|
+|s.no|name|address|hobbies|photo|
+|----|----|-------|-------|-----|
+|1|Shama|Yadgir|listening to music|<img src="https://user-images.githubusercontent.com/105427676/168609033-4541a346-e76b-4b99-875d-6610caad49d8.jpeg" width="90">|
+|2|Sanika|Belagavi|singing|<img src="https://user-images.githubusercontent.com/105427676/168607212-86cd7633-9167-4604-ad4d-dcc6b509e59c.jpeg" width="90">|
+|3|Kushal| |cricket|
+|4|Aryan| |gaming|
